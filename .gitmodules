@@ -1,0 +1,3 @@
+[submodule "hiddify-panel/src"]
+	path = hiddify-panel/src
+	url = https://github.com/macrodigital283/HiddifyPanel-full.git
